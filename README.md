@@ -16,6 +16,7 @@ Most startups don't lose enterprise deals because they lack a SOC 2 Type II or I
 | **English (US/Global)** | [1-Page Security Overview (Trust Page)](./templates/en/one-page-security-overview.md) | Sending *before* procurement drops a 300-row sheet |
 | **日本語 (Japan B2B)** | [ISMS・Pマーク未取得 誠実な代替回答 12選](./templates/ja/12-pre-isms-answers.md) | 大手企業・情シス向けセキュリティチェックシート（IPA準拠） |
 | **日本語 (Japan B2B)** | [A4一枚・セキュリティ対策概要書テンプレート](./templates/ja/a4-security-overview-ja.md) | 商談初期の先出しで200問Excelを短縮・回避する構成 |
+| **日本語 (Japan B2B)** | [生成AI（ChatGPT/Claude/Bedrock）審査対応テンプレート 8選（2026）](./templates/ja/genai-2026-questionnaire-answers.md) | 学習オプトアウト・ZDR・越境移転・シャドーAI統制の情シス審査 |
 
 ## Quick Comparison: Instant Pushback vs. First-Pass Approval
 
